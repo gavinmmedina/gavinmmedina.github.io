@@ -10,7 +10,7 @@ redirect_from:
 
 **I am on the 2026-27 academic job market**.
 
-I am a Ph.D. candidate in the Department of Politics at [Princeton University](https://politics.princeton.edu/). I study race and ethnic politics with a focus on American public opinion on foreign policy. My research focuses on how Americans' perceptions of their own race and the race of others shape their attitudes toward domestic and international politics.
+I am a Ph.D. candidate in the Department of Politics at [Princeton University](https://politics.princeton.edu/). I study race and ethnic politics with a focus on American public opinion on foreign policy. My research focuses on how Americans' race and racial attitudes shape their attitudes toward domestic and international politics.
 
 Job Market Paper
 ======
@@ -65,7 +65,7 @@ Research in Progress
 ======
 <ul>
   <li>
-    <b>Black and White in Blue: Race, Party, and Foreign Policy Opinion</b>
+    <b>Racial and Partisan Divides in American Foreign PolicyOpinion: Black and White in Blue and Red</b>
     <br>
   </li>
 </ul>
