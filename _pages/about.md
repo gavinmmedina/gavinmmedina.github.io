@@ -65,7 +65,7 @@ Research in Progress
 ======
 <ul>
   <li>
-    <b>Racial and Partisan Divides in American Foreign PolicyOpinion: Black and White in Blue and Red</b>
+    <b>Racial and Partisan Divides in American Foreign Policy Opinion: Black and White in Blue and Red</b>
     <br>
   </li>
 </ul>
